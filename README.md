@@ -1,14 +1,60 @@
 # Corvo
 
-I build and maintain emergency-management and tactical-communications tooling with [FreeTAKTeam](https://github.com/FreeTAKTeam), with a focus on Reticulum, LXMF, mobile field workflows, and interoperable command-and-control systems.
+I work with [FreeTAKTeam](https://github.com/FreeTAKTeam) on open source situational-awareness, emergency-management, and tactical-communications systems. My work spans TAK-compatible server tooling, Reticulum/LXMF communications, mobile field workflows, integration hubs, documentation, testing, and digital-engineering automation.
 
-## Current Focus
+FreeTAKTeam is a group of developers focused on Situational Awareness and Open Source. The main project is [FreeTAKServer](https://github.com/FreeTAKTeam/FreeTakServer), a situational-awareness server compatible with TAK clients.
 
-- Reticulum and LXMF runtime work
-- FreeTAKTeam mobile emergency-management tooling
-- Checklist, mission, and field-operations workflows
-- API and deployment reliability for resilient communications systems
+## Situational Awareness
 
-## FreeTAKTeam Work
+I contribute around the systems that support field operators, TAK clients, server administration, testing, and deployment:
 
-Most of my active engineering work is in the FreeTAKTeam organization. Public work includes issues, pull requests, reviews, and commits across repositories such as LXMF-rs, reticulum_mobile_emergency_management, and Reticulum/OpenAPI tooling.
+- [FreeTakServer](https://github.com/FreeTAKTeam/FreeTakServer): TAK-compatible situational-awareness server.
+- [UI](https://github.com/FreeTAKTeam/UI): FreeTAKServer web user interface.
+- [FreeTAKHub-Installation](https://github.com/FreeTAKTeam/FreeTAKHub-Installation): Ansible and ZeroTouch installation support.
+- [FreeTAKServer-User-Docs](https://github.com/FreeTAKTeam/FreeTAKServer-User-Docs): end-user documentation.
+- [FreeTAKTest](https://github.com/FreeTAKTeam/FreeTAKTest): test data and utilities for TAK servers and clients.
+- [FreeTAKMumla_Plugin](https://github.com/FreeTAKTeam/FreeTAKMumla_Plugin): ATAK plugin support for Mumla Android workflows.
+- [FreeTAKUAS](https://github.com/FreeTAKTeam/FreeTAKUAS): DJI drone application integrations for FreeTAKServer.
+
+## FreeTAKHub Integrations
+
+A large part of the FreeTAKTeam portfolio is connecting FreeTAKServer with other operational systems. This is the area where my work often touches messaging, maps, media, forms, alerts, and cross-system reliability:
+
+- [FreeTAKHub_meshtastic](https://github.com/FreeTAKTeam/FreeTAKHub_meshtastic): FreeTAKServer and Meshtastic integration using MQTT and Node-RED.
+- [FreeTAKHub-Webmap](https://github.com/FreeTAKTeam/FreeTAKHub-Webmap): web map for viewing and creating FreeTAKServer messages.
+- [FreeTAKHub_Forms_SALUTE](https://github.com/FreeTAKTeam/FreeTAKHub_Forms_SALUTE): SALUTE report creation in FreeTAKServer.
+- [FreeTAKHub_VideoChecker](https://github.com/FreeTAKTeam/FreeTAKHub_VideoChecker): media-server integration for TAK server and connected clients.
+- [FreeTAK_Hub_Telegram](https://github.com/FreeTAKTeam/FreeTAK_Hub_Telegram): Telegram bridge for FreeTAKServer.
+- [FreeTAKHUB_UkraineMap](https://github.com/FreeTAKTeam/FreeTAKHUB_UkraineMap): live operational map project.
+- [FreeTAKHUB-GlobalEmergencies](https://github.com/FreeTAKTeam/FreeTAKHUB-GlobalEmergencies): EMS global alert ingestion, CoT transformation, and FreeTAKServer publishing.
+
+## Reticulum, LXMF, and Mobile Field Workflows
+
+My recent engineering focus also includes resilient communications and field workflows in FreeTAKTeam repositories, including:
+
+- [LXMF-rs](https://github.com/FreeTAKTeam/LXMF-rs): Rust work around LXMF and Reticulum-compatible messaging.
+- [reticulum_mobile_emergency_management](https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management): mobile emergency-management workflows over Reticulum/LXMF.
+- Reticulum/OpenAPI tooling and runtime reliability work for emergency-management services.
+- Checklist, mission, acknowledgement, and operational reporting flows for field use.
+
+## Digital Engineering
+
+FreeTAKTeam also maintains Digital Engineering repositories that support modeling, API generation, component generation, and automation. Not all are public, but the public portfolio describes the direction of the work:
+
+- [DigitalArchitectureFramework](https://github.com/FreeTAKTeam/DigitalArchitectureFramework): modeling tools for Digital Engineering.
+- [DAF_DP_Component_Generator](https://github.com/FreeTAKTeam/DAF_DP_Component_Generator): DigitalPy component generation from DAF models.
+- [DAF_OAS_Generator](https://github.com/FreeTAKTeam/DAF_OAS_Generator): OpenAPI generation from DAF models.
+- [DAF_DP_UI_Generator](https://github.com/FreeTAKTeam/DAF_DP_UI_Generator): DigitalPy component generation from OpenAPI specifications.
+- [LSO_API_Importer](https://github.com/FreeTAKTeam/LSO_API_Importer): MEF LSO API import support.
+- [OAS3_JSON_Parser](https://github.com/FreeTAKTeam/OAS3_JSON_Parser): OAS3 JSON parsing using XText.
+- [DAF_relationshipManager](https://github.com/FreeTAKTeam/DAF_relationshipManager): relationship management using AI.
+- [DigitalPy](https://github.com/FreeTAKTeam/DigitalPy): Python framework for Digital Engineering.
+- [DigitalPyHelloWorld](https://github.com/FreeTAKTeam/DigitalPyHelloWorld): minimal DigitalPy application.
+- [Nest.JS OpenAPI Generator](https://github.com/FreeTAKTeam/Nest.JS-OpenAPI-Generator): NestJS generator support for AI-assisted OpenAPI workflows.
+
+## What I Care About
+
+- Operational software that works in constrained and unreliable environments.
+- Open source systems for emergency management and situational awareness.
+- Clear integration paths between TAK, Reticulum, LXMF, Meshtastic, maps, media, and alerting systems.
+- Practical documentation, testability, and deployment workflows that help teams run the software in the field.
