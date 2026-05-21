@@ -34,7 +34,7 @@ My recent engineering focus also includes resilient communications and field wor
 
 - [LXMF-rs](https://github.com/FreeTAKTeam/LXMF-rs): Rust work around LXMF and Reticulum-compatible messaging.
 - [reticulum_mobile_emergency_management](https://github.com/FreeTAKTeam/reticulum_mobile_emergency_management): mobile emergency-management workflows over Reticulum/LXMF.
-- Reticulum/OpenAPI tooling and runtime reliability work for emergency-management services.
+- [Reticulum_OpenAPI](https://github.com/FreeTAKTeam/Reticulum_OpenAPI): Reticulum/LXMF-based API tooling and runtime reliability work for emergency-management services.
 - Checklist, mission, acknowledgement, and operational reporting flows for field use.
 
 ## Digital Engineering
@@ -50,7 +50,7 @@ FreeTAKTeam also maintains Digital Engineering repositories that support modelin
 - [DAF_relationshipManager](https://github.com/FreeTAKTeam/DAF_relationshipManager): relationship management using AI.
 - [DigitalPy](https://github.com/FreeTAKTeam/DigitalPy): Python framework for Digital Engineering.
 - [DigitalPyHelloWorld](https://github.com/FreeTAKTeam/DigitalPyHelloWorld): minimal DigitalPy application.
-- [Nest.JS OpenAPI Generator](https://github.com/FreeTAKTeam/Nest.JS-OpenAPI-Generator): NestJS generator support for AI-assisted OpenAPI workflows.
+- [openapi-generator](https://github.com/FreeTAKTeam/openapi-generator): OpenAPI generator support for API clients, server stubs, documentation, and configuration.
 
 ## What I Care About
 
